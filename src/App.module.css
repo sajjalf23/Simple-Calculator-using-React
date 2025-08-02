@@ -1,0 +1,25 @@
+.calculator{
+    background-color: burlywood;
+    width: 250px;
+    height: 350px;
+    border-radius: 2%;
+    border: 2px;
+}
+
+.ans{
+    margin: 10px;
+    height: 50px;
+    width: 220px;
+}
+
+.btns{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.eachbtn{
+    height: 50px;
+    width: 50px;
+    margin: 2px;
+}

@@ -1,0 +1,7 @@
+.app-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center; /* horizontally center */
+  align-items: center;     /* vertically center */
+  background-color: #f5f5f5; /* optional */
+}
